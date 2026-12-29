@@ -1,0 +1,52 @@
+# Third-party code: links are in each film's README.md
+.vendor/
+**/.claude/skills/
+
+# Film resources: local only
+**/refs/*
+**/models/*
+**/audio/*
+**/scripts/*
+**/renders/*
+!**/refs/.gitkeep
+!**/models/.gitkeep
+!**/audio/.gitkeep
+!**/scripts/.gitkeep
+!**/renders/.gitkeep
+
+# Film text and logs: local only
+SPEC.md
+STORYBOARD.md
+SETUP_LOG.md
+*_HANDOFF.md
+
+# Asset types, in any folder
+*.blend
+*.blend[0-9]*
+*.glb
+*.gltf
+*.fbx
+*.obj
+*.mtl
+*.stl
+*.ply
+*.abc
+*.usd*
+*.hdr
+*.exr
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.tif
+*.tiff
+*.psd
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# Local settings
+.env
+**/.claude/settings.local.json
+__pycache__/
