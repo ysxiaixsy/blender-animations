@@ -1,0 +1,14 @@
+# Car film
+- Read CAR_FILM_HANDOFF.md and SETUP_LOG.md first, if they exist.
+- Use the Blender MCP for live scene work.
+- Never run tools/bridge.py from the film skills. It uses port 9876, the same as the MCP.
+- Keep the MCP on localhost. Keep safe mode on.
+- If safe mode blocks file access, use the headless runner or ask JP to do the step by hand.
+- Use headless Blender for long renders. Save the .blend first.
+- Use the film skills for workflow only. Do not copy their scenes.
+- Previs first: JP approves a cheap 2D sketch of every shot before any Blender scene work.
+- Render low-quality stills first. Ask before any full render.
+- This film is 24 fps. JP's films use 24, 30 or 60 fps, and 60 is the maximum.
+- Keep Python in scripts/ and output in renders/.
+- Use original designs only. No real brands or logos.
+- Commit setup files only. Never commit models, images, .blend files, renders or third-party skills.
