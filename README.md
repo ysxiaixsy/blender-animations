@@ -1,0 +1,51 @@
+# blender-animations
+
+Templates for short cinematic films made with Claude Code and Blender.
+This repo has setup files only. You bring your own models, images and textures.
+
+## Films
+
+| Folder | Description |
+|---|---|
+| [car-film](car-film/README.md) | An 18-second car film with steady, cinematic shots |
+
+## Find your way around
+
+```text
+README.md        you are here
+.gitignore       keeps assets, renders and third-party code out of Git
+<film>/          one self-contained folder per film
+  README.md      setup and skill links for this film. Start here
+  CLAUDE.md      rules that Claude Code follows
+  .mcp.json      connects Claude Code to Blender
+  *.template.md  blank forms to copy and fill in
+  refs/          your design images
+  models/        your 3D models
+  audio/         your music and sound effects
+  scripts/       Blender Python
+  renders/       output
+.vendor/         third-party repos that you clone (not in Git)
+```
+
+## Use a film
+1. Clone this repo.
+2. Open the film's folder and follow its README.
+3. Start Claude Code **inside the film's folder**, not here. Each film has its own skills and settings.
+
+## Preview before you render
+Final renders are slow and expensive. Approve every shot while it is still cheap to change:
+
+1. **Previs**: flat 2D sketches of all shots, playing at real timing in a browser. No Blender needed.
+2. **Animatic**: grey boxes and the real cameras in Blender, at preview quality.
+3. **Stills**: one final-quality frame per shot.
+4. **Final render**: one folder per shot, so that you can redo one shot without the others.
+
+If you want to change a shot, go back to the earliest step that shows the problem.
+
+## Add a film
+1. Copy the folder structure of an existing film and give it a new name.
+2. Change its `README.md`, `CLAUDE.md` and templates to fit the new film. Choose 24, 30 or 60 fps (60 is the maximum). More frames per second means a longer render.
+3. Add it to the Films table above.
+
+## What is not in this repo
+Models, images, textures, audio, `.blend` files, renders and third-party skills stay on your computer. Git does not back them up, so keep your own copy.
