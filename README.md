@@ -1,7 +1,12 @@
 # blender-animations
 
 Short cinematic films made with Claude Code and Blender, and the templates behind them.
-This repo has setup files only. You bring your own models, images and textures.
+This repo has setup files and two process pictures. You bring your own models, images and textures.
+
+![One moment of the car film in six versions: sketch, blockout, detailed car, lighting, first effects and final render](car-film/docs/process/shot_12.gif)
+
+*One moment of the [car film](car-film/README.md), from the first sketch to the final render.*
+*Car model by Ddiaz Design, modified ([full credit and license](car-film/README.md#credits)).*
 
 **[Watch the finished film](https://www.facebook.com/share/v/1A5eH5Wwpb/)** (33 seconds, warning: flashing lights)
 
@@ -21,6 +26,7 @@ README.md        you are here
   CLAUDE.md      rules that Claude Code follows
   .mcp.json      connects Claude Code to Blender
   *.template.md  blank forms to copy and fill in
+  docs/process/  sample pictures of the process
   refs/          your design images
   models/        your 3D models
   audio/         your music and sound effects
@@ -42,6 +48,10 @@ Final renders are slow and expensive. Approve every shot while it is still cheap
 3. **Stills**: one final-quality frame per shot.
 4. **Final render**: one folder per shot, so that you can redo one shot without the others.
 
+The same moment of the car film at each step. v1 is the previs and v2 is the animatic. v3 to v5 add the detailed car, the light and the first effects, and v6 is the final render:
+
+![A police car chasing the BMW in six versions, from flat shapes to the final rainy night street](car-film/docs/process/shot_15.jpg)
+
 If you want to change a shot, go back to the earliest step that shows the problem.
 
 ## Add a film
@@ -51,3 +61,5 @@ If you want to change a shot, go back to the earliest step that shows the proble
 
 ## What is not in this repo
 Models, images, textures, audio, `.blend` files, renders and third-party skills stay on your computer. Git does not back them up, so keep your own copy.
+
+The only exception is `docs/process/`: a few small pictures that show what to expect.

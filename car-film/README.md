@@ -69,4 +69,6 @@ Git ignores your filled-in files, images, models and audio.
 - **Song in the film:** ÉWN & Whogaux - Start That Fire (slowed). Music provided by NoCopyrightSounds. Free Download/Stream: https://ncs.io/startthatfire
 - **Engine sound in the film:** Need for Speed: Most Wanted (EA)
 
+The pictures in [docs/process](docs/process) show the car model, so they are shared under the same license (CC BY-NC-SA 4.0).
+
 Non-commercial fan work. Not affiliated with EA or BMW.

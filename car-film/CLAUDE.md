@@ -12,4 +12,4 @@
 - Keep Python in scripts/ and output in renders/.
 - This is a personal, non-commercial fan film of the BMW M3 GTR from Need for Speed: Most Wanted. That car may keep its real design and logos. Everything else is original, with no other brands.
 - Credit the car model wherever the film is shown. The credit line is in models/CREDITS.md.
-- Commit setup files only. Never commit models, images, .blend files, renders or third-party skills.
+- Commit setup files only. Never commit models, images, .blend files, renders or third-party skills. The only exception is docs/process/: a few small pictures that show people what to expect.
