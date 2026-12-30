@@ -1,7 +1,22 @@
 # Car film
 
-A template for an 18-second car film: one car, steady cameras, 24 fps, 1080p.
+The setup behind a 33-second fan film of the BMW M3 GTR from Need for Speed: Most Wanted. 18 shots cut to music, 24 fps, 1080p.
+Use it as a template for your own car film.
+
+**[Watch the film](https://www.facebook.com/share/v/1A5eH5Wwpb/)** (warning: flashing lights)
+
 Repo overview: [../README.md](../README.md)
+
+## What to expect
+Numbers from the finished film, made on a laptop with an RTX 4050 and 8 GB of RAM:
+
+| | |
+|---|---|
+| Shots | 18 |
+| Frames to render | 784, plus 16 black frames at the end |
+| Final render | About 8 hours |
+| Disk space for the final frames | About 9 GB |
+| Rounds of effects before the final render | 3 |
 
 ## Requirements
 - Windows, and a GPU that Cycles supports (recommended)
@@ -48,3 +63,10 @@ Do not run `tools/bridge.py` from the film skills. It uses the same port as the 
 3. Run `claude` in this folder and approve the `blender` server.
 
 Git ignores your filled-in files, images, models and audio.
+
+## Credits
+- **Car model:** "2005 BMW M3 E46 GTR - NFS Most Wanted" (https://skfb.ly/p9YLz) by Ddiaz Design is licensed under [CC BY-NC-SA 4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/). Modified: driver, license plate, paint, lights and window tint.
+- **Song in the film:** ÉWN & Whogaux - Start That Fire (slowed). Music provided by NoCopyrightSounds. Free Download/Stream: https://ncs.io/startthatfire
+- **Engine sound in the film:** Need for Speed: Most Wanted (EA)
+
+Non-commercial fan work. Not affiliated with EA or BMW.

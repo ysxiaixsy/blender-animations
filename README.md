@@ -1,13 +1,15 @@
 # blender-animations
 
-Templates for short cinematic films made with Claude Code and Blender.
+Short cinematic films made with Claude Code and Blender, and the templates behind them.
 This repo has setup files only. You bring your own models, images and textures.
+
+**[Watch the finished film](https://www.facebook.com/share/v/1A5eH5Wwpb/)** (33 seconds, warning: flashing lights)
 
 ## Films
 
 | Folder | Description |
 |---|---|
-| [car-film](car-film/README.md) | An 18-second car film with steady, cinematic shots |
+| [car-film](car-film/README.md) | A 33-second fan film of the BMW M3 GTR from Need for Speed: Most Wanted |
 
 ## Find your way around
 
