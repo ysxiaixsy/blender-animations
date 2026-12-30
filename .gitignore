@@ -38,6 +38,7 @@ SETUP_LOG.md
 *.jpg
 *.jpeg
 *.webp
+*.gif
 *.tif
 *.tiff
 *.psd
@@ -45,6 +46,10 @@ SETUP_LOG.md
 *.mov
 *.wav
 *.mp3
+
+# The only pictures in the repo: small samples of the process
+!**/docs/process/*.jpg
+!**/docs/process/*.gif
 
 # Local settings
 .env
